@@ -43,9 +43,7 @@ Task01 is a simple Java web application implemented using JSP pages. It demonstr
 - This project is intentionally minimal and focused on teaching basic JSP usage. For production apps, prefer using Servlets for controller logic, JSP only for views, and follow MVC patterns.
 - If you are using an IDE (Eclipse/IntelliJ), import the project as a Dynamic Web Project or Maven/Gradle project if you add build configuration.
 
-## Author
 
-Created as part of a learning exercise. For changes or questions, update or open an issue in the repository.
 
 ## License
 
